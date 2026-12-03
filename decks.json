@@ -666295,6 +666295,396 @@
     "source": "https://secretlair.wizards.com/us/product/1255733"
   },
   {
+    "name": "Dune: Balance of Power",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-02",
+    "cards": [
+      {
+        "name": "Paul Atreides, Ducal Heir",
+        "set_code": "sld",
+        "number": "2912",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "ebf98ae1-bdef-5e0d-b7cc-9519a23a5c0e"
+      },
+      {
+        "name": "Reverend Mother Jessica",
+        "set_code": "sld",
+        "number": "2913",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "c451b02e-3489-5da7-8c0c-17dd43cbd8f3"
+      },
+      {
+        "name": "Padishah Emperor Shaddam IV",
+        "set_code": "sld",
+        "number": "2914",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "3164e4a4-9fdd-572f-b4f5-4dabd4fdee7f"
+      },
+      {
+        "name": "Baron Vladimir Harkonnen",
+        "set_code": "sld",
+        "number": "2915",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "6fa1b287-11b2-5d4a-839a-3b37277f81c6"
+      },
+      {
+        "name": "Chani, Blade of Sietch Tabr",
+        "set_code": "sld",
+        "number": "2916",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "61bf8895-5fa0-541e-acaa-051503226a75"
+      },
+      {
+        "name": "Mohiam, Imperial Truthsayer",
+        "set_code": "sld",
+        "number": "2917",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "677a5d88-243f-5166-9269-71466f05722d"
+      },
+      {
+        "name": "Muad'Dib, Prophet Foretold",
+        "set_code": "sld",
+        "number": "2918",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "e1b2ab02-9951-51c9-a144-8958245d3164"
+      },
+      {
+        "name": "Princess Irulan Corrino",
+        "set_code": "sld",
+        "number": "2919",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "77909fb6-5c96-55fa-b9b3-3f4d9b13f59a"
+      }
+    ],
+    "sideboard": [],
+    "tokens": [],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1255781"
+  },
+  {
+    "name": "Dune: Balance of Power Foil Edition",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-02",
+    "cards": [
+      {
+        "name": "Paul Atreides, Ducal Heir",
+        "set_code": "sld",
+        "number": "2912",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "ebf98ae1-bdef-5e0d-b7cc-9519a23a5c0e"
+      },
+      {
+        "name": "Reverend Mother Jessica",
+        "set_code": "sld",
+        "number": "2913",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "c451b02e-3489-5da7-8c0c-17dd43cbd8f3"
+      },
+      {
+        "name": "Padishah Emperor Shaddam IV",
+        "set_code": "sld",
+        "number": "2914",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "3164e4a4-9fdd-572f-b4f5-4dabd4fdee7f"
+      },
+      {
+        "name": "Baron Vladimir Harkonnen",
+        "set_code": "sld",
+        "number": "2915",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "6fa1b287-11b2-5d4a-839a-3b37277f81c6"
+      },
+      {
+        "name": "Chani, Blade of Sietch Tabr",
+        "set_code": "sld",
+        "number": "2916",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "61bf8895-5fa0-541e-acaa-051503226a75"
+      },
+      {
+        "name": "Mohiam, Imperial Truthsayer",
+        "set_code": "sld",
+        "number": "2917",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "677a5d88-243f-5166-9269-71466f05722d"
+      },
+      {
+        "name": "Muad'Dib, Prophet Foretold",
+        "set_code": "sld",
+        "number": "2918",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "e1b2ab02-9951-51c9-a144-8958245d3164"
+      },
+      {
+        "name": "Princess Irulan Corrino",
+        "set_code": "sld",
+        "number": "2919",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "77909fb6-5c96-55fa-b9b3-3f4d9b13f59a"
+      }
+    ],
+    "sideboard": [],
+    "tokens": [],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1255780"
+  },
+  {
+    "name": "Dune: Deserts of Arrakis",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-02",
+    "cards": [
+      {
+        "name": "Shai-Hulud",
+        "set_code": "sld",
+        "number": "2920",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "fb0fde4c-e18a-5ea6-aa32-630b7b74c04b"
+      },
+      {
+        "name": "Weathered Wayfarer",
+        "set_code": "sld",
+        "number": "2921",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "bbb624e8-e5e7-5604-aa86-c12aab1b3f6f"
+      },
+      {
+        "name": "Sandwurm Convergence",
+        "set_code": "sld",
+        "number": "2922",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "d76ce6ae-d92b-5b4b-b459-98dea8444ca6"
+      },
+      {
+        "name": "Blackblade Reforged",
+        "set_code": "sld",
+        "number": "2923",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "5a8764c7-7fb5-5cdf-ba7b-480524f88f2a"
+      },
+      {
+        "name": "Quicksilver Amulet",
+        "set_code": "sld",
+        "number": "2924",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "32e19599-431c-52fe-ad4a-c1a37e26e8e4"
+      }
+    ],
+    "sideboard": [],
+    "tokens": [
+      {
+        "count": 1,
+        "foil": false,
+        "mtgjson_uuid": "1afb8317-f5f2-5699-a164-204aab69dff5",
+        "name": "Wurm",
+        "number": "2925",
+        "set_code": "SLD"
+      }
+    ],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1255783"
+  },
+  {
+    "name": "Dune: Deserts of Arrakis Foil Edition",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-02",
+    "cards": [
+      {
+        "name": "Shai-Hulud",
+        "set_code": "sld",
+        "number": "2920",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "fb0fde4c-e18a-5ea6-aa32-630b7b74c04b"
+      },
+      {
+        "name": "Weathered Wayfarer",
+        "set_code": "sld",
+        "number": "2921",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "bbb624e8-e5e7-5604-aa86-c12aab1b3f6f"
+      },
+      {
+        "name": "Sandwurm Convergence",
+        "set_code": "sld",
+        "number": "2922",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "d76ce6ae-d92b-5b4b-b459-98dea8444ca6"
+      },
+      {
+        "name": "Blackblade Reforged",
+        "set_code": "sld",
+        "number": "2923",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "5a8764c7-7fb5-5cdf-ba7b-480524f88f2a"
+      },
+      {
+        "name": "Quicksilver Amulet",
+        "set_code": "sld",
+        "number": "2924",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "32e19599-431c-52fe-ad4a-c1a37e26e8e4"
+      }
+    ],
+    "sideboard": [],
+    "tokens": [
+      {
+        "count": 1,
+        "foil": true,
+        "mtgjson_uuid": "1afb8317-f5f2-5699-a164-204aab69dff5",
+        "name": "Wurm",
+        "number": "2925",
+        "set_code": "SLD"
+      }
+    ],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1255782"
+  },
+  {
+    "name": "Dune: Spice Halo Foil Edition",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-02",
+    "cards": [
+      {
+        "name": "Halo Fountain",
+        "set_code": "sld",
+        "number": "2926",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "7223a826-406c-5bb6-a02f-1cb3a06e2e36"
+      },
+      {
+        "name": "Revel in Riches",
+        "set_code": "sld",
+        "number": "2927",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "f3b9bc98-ca05-5c1f-98d2-0bd70816d346"
+      },
+      {
+        "name": "Hedge Shredder",
+        "set_code": "sld",
+        "number": "2928",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "7c0eadd4-7546-5d0b-8b7d-a9e7ae647409"
+      },
+      {
+        "name": "Cultivator's Caravan",
+        "set_code": "sld",
+        "number": "2929",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "36aa4d7f-d0aa-5f50-92b1-347862d8f898"
+      },
+      {
+        "name": "Darksteel Forge",
+        "set_code": "sld",
+        "number": "2930",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "562705ea-3030-54d0-ab89-fc3bf48833c1"
+      }
+    ],
+    "sideboard": [],
+    "tokens": [
+      {
+        "count": 1,
+        "foil": true,
+        "mtgjson_uuid": "468bef4e-1a93-53eb-adc0-e2c803a6c533",
+        "name": "Treasure",
+        "number": "2931",
+        "set_code": "SLD"
+      }
+    ],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1255784"
+  },
+  {
     "name": "Dungeons & Dragons: An Exhibition of Adventure",
     "type": "Secret Lair Drop",
     "category": "box",
