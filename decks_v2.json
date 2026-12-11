@@ -516984,6 +516984,134 @@
     "source": "https://mtg.wiki/page/Welcome_Deck_2016/Welcome_decks"
   },
   {
+    "name": "SDCC 2016 Zombie Planeswalker Set",
+    "type": "San Diego Comic Con Promos",
+    "category": "box",
+    "format": null,
+    "set_code": "ps16",
+    "set_name": "San Diego Comic-Con 2016",
+    "release_date": "2016-07-21",
+    "cards": [
+      {
+        "name": "Gideon, Ally of Zendikar",
+        "set_code": "ps16",
+        "number": "29",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "0209a30b-f73a-5dcc-a6a2-7cd315235a33"
+      },
+      {
+        "name": "Jace, Unraveler of Secrets",
+        "set_code": "ps16",
+        "number": "69",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "ee1f91d3-f1b2-5273-9a1c-729cd0365b73"
+      },
+      {
+        "name": "Liliana, the Last Hope",
+        "set_code": "ps16",
+        "number": "93",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "2949e3cb-bd94-54b7-9f7e-395bd32e7147"
+      },
+      {
+        "name": "Chandra, Flamecaller",
+        "set_code": "ps16",
+        "number": "104",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "cded0b6a-b5cf-59e7-9e13-aaa721a7bd39"
+      },
+      {
+        "name": "Nissa, Voice of Zendikar",
+        "set_code": "ps16",
+        "number": "138",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "ef7fcbc1-1636-5841-b001-2b3d9ea716f3"
+      }
+    ],
+    "sideboard": [],
+    "commander": [],
+    "displayCommander": [],
+    "planarDeck": [],
+    "schemeDeck": [],
+    "tokens": [],
+    "languages": [
+      "en"
+    ],
+    "sourceSetCodes": [
+      "ps16"
+    ],
+    "source": "https://mtg.wiki/wiki/Comic-Con"
+  },
+  {
+    "name": "SDCC 2016 Zombie Planeswalkers",
+    "type": "Box Set",
+    "category": "box",
+    "format": null,
+    "set_code": "ps16",
+    "set_name": "San Diego Comic-Con 2016",
+    "release_date": "2016-10-01",
+    "cards": [
+      {
+        "name": "Gideon, Ally of Zendikar",
+        "set_code": "ps16",
+        "number": "29",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "0209a30b-f73a-5dcc-a6a2-7cd315235a33"
+      },
+      {
+        "name": "Jace, Unraveler of Secrets",
+        "set_code": "ps16",
+        "number": "69",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "ee1f91d3-f1b2-5273-9a1c-729cd0365b73"
+      },
+      {
+        "name": "Liliana, the Last Hope",
+        "set_code": "ps16",
+        "number": "93",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "2949e3cb-bd94-54b7-9f7e-395bd32e7147"
+      },
+      {
+        "name": "Chandra, Flamecaller",
+        "set_code": "ps16",
+        "number": "104",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "cded0b6a-b5cf-59e7-9e13-aaa721a7bd39"
+      },
+      {
+        "name": "Nissa, Voice of Zendikar",
+        "set_code": "ps16",
+        "number": "138",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "ef7fcbc1-1636-5841-b001-2b3d9ea716f3"
+      }
+    ],
+    "sideboard": [],
+    "commander": [],
+    "displayCommander": [],
+    "planarDeck": [],
+    "schemeDeck": [],
+    "tokens": [],
+    "languages": [
+      "en"
+    ],
+    "sourceSetCodes": [
+      "ps16"
+    ],
+    "source": "https://mtg.wiki/wiki/Comic-Con"
+  },
+  {
     "name": "Dangerous Knowledge",
     "type": "Intro Pack",
     "category": "deck",
@@ -531034,134 +531162,6 @@
       "soi"
     ],
     "source": "https://mtg.wiki/wiki/Kaladesh/Deck_Builder%27s_Toolkit"
-  },
-  {
-    "name": "SDCC 2016 Zombie Planeswalker Set",
-    "type": "San Diego Comic Con Promos",
-    "category": "box",
-    "format": null,
-    "set_code": "ps16",
-    "set_name": "San Diego Comic-Con 2016",
-    "release_date": "2016-07-21",
-    "cards": [
-      {
-        "name": "Gideon, Ally of Zendikar",
-        "set_code": "ps16",
-        "number": "29",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "0209a30b-f73a-5dcc-a6a2-7cd315235a33"
-      },
-      {
-        "name": "Jace, Unraveler of Secrets",
-        "set_code": "ps16",
-        "number": "69",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "ee1f91d3-f1b2-5273-9a1c-729cd0365b73"
-      },
-      {
-        "name": "Liliana, the Last Hope",
-        "set_code": "ps16",
-        "number": "93",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "2949e3cb-bd94-54b7-9f7e-395bd32e7147"
-      },
-      {
-        "name": "Chandra, Flamecaller",
-        "set_code": "ps16",
-        "number": "104",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "cded0b6a-b5cf-59e7-9e13-aaa721a7bd39"
-      },
-      {
-        "name": "Nissa, Voice of Zendikar",
-        "set_code": "ps16",
-        "number": "138",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "ef7fcbc1-1636-5841-b001-2b3d9ea716f3"
-      }
-    ],
-    "sideboard": [],
-    "commander": [],
-    "displayCommander": [],
-    "planarDeck": [],
-    "schemeDeck": [],
-    "tokens": [],
-    "languages": [
-      "en"
-    ],
-    "sourceSetCodes": [
-      "ps16"
-    ],
-    "source": "https://mtg.wiki/wiki/Comic-Con"
-  },
-  {
-    "name": "SDCC 2016 Zombie Planeswalkers",
-    "type": "Box Set",
-    "category": "box",
-    "format": null,
-    "set_code": "ps16",
-    "set_name": "San Diego Comic-Con 2016",
-    "release_date": "2016-10-01",
-    "cards": [
-      {
-        "name": "Gideon, Ally of Zendikar",
-        "set_code": "ps16",
-        "number": "29",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "0209a30b-f73a-5dcc-a6a2-7cd315235a33"
-      },
-      {
-        "name": "Jace, Unraveler of Secrets",
-        "set_code": "ps16",
-        "number": "69",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "ee1f91d3-f1b2-5273-9a1c-729cd0365b73"
-      },
-      {
-        "name": "Liliana, the Last Hope",
-        "set_code": "ps16",
-        "number": "93",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "2949e3cb-bd94-54b7-9f7e-395bd32e7147"
-      },
-      {
-        "name": "Chandra, Flamecaller",
-        "set_code": "ps16",
-        "number": "104",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "cded0b6a-b5cf-59e7-9e13-aaa721a7bd39"
-      },
-      {
-        "name": "Nissa, Voice of Zendikar",
-        "set_code": "ps16",
-        "number": "138",
-        "foil": true,
-        "count": 1,
-        "mtgjson_uuid": "ef7fcbc1-1636-5841-b001-2b3d9ea716f3"
-      }
-    ],
-    "sideboard": [],
-    "commander": [],
-    "displayCommander": [],
-    "planarDeck": [],
-    "schemeDeck": [],
-    "tokens": [],
-    "languages": [
-      "en"
-    ],
-    "sourceSetCodes": [
-      "ps16"
-    ],
-    "source": "https://mtg.wiki/wiki/Comic-Con"
   },
   {
     "name": "Breed Lethality",
