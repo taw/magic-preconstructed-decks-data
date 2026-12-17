@@ -694568,6 +694568,148 @@
     "source": "https://secretlair.wizards.com/us/product/1253703"
   },
   {
+    "name": "Marvel: Squirrel Girl Foil Edition",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-17",
+    "cards": [
+      {
+        "name": "Druid's Call",
+        "set_code": "sld",
+        "number": "2583",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "224bb1e5-6c00-593c-8c63-6d2e97c7f3dd"
+      },
+      {
+        "name": "Honored Dreyleader",
+        "set_code": "sld",
+        "number": "2584",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "886a43d1-b034-557f-bbd4-cdd84c2575ee"
+      },
+      {
+        "name": "Scurry of Squirrels",
+        "set_code": "sld",
+        "number": "2585",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "1a81d4c0-3d7a-5c6b-9856-40ecf7e779bf"
+      },
+      {
+        "name": "Squirrel Nest",
+        "set_code": "sld",
+        "number": "2586",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "9d06ed91-de7e-5c63-b34b-6312194dc574"
+      },
+      {
+        "name": "Sol Ring",
+        "set_code": "sld",
+        "number": "2587",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "133bf731-d7fc-54e4-82c8-7c7426e1e45b"
+      },
+      {
+        "name": "Swarmyard",
+        "set_code": "sld",
+        "number": "2588",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "f2b775e1-3eec-56c7-bf22-77dead65cd0f"
+      }
+    ],
+    "sideboard": [],
+    "commander": [],
+    "displayCommander": [],
+    "planarDeck": [],
+    "schemeDeck": [],
+    "tokens": [],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1253702"
+  },
+  {
+    "name": "Marvel: The Will of Doom",
+    "type": "Secret Lair Drop",
+    "category": "box",
+    "format": null,
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "release_date": "2026-12-17",
+    "cards": [
+      {
+        "name": "Praetor's Grasp",
+        "set_code": "sld",
+        "number": "2606",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "6002f3e5-6237-527f-a070-514e269c30ea"
+      },
+      {
+        "name": "Court of Ambition",
+        "set_code": "sld",
+        "number": "2607",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "0d7c85b2-284a-5239-92b5-95a22113110c"
+      },
+      {
+        "name": "Infernal Grasp",
+        "set_code": "sld",
+        "number": "2608",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "c165f67c-43fd-5329-aca0-c899e92b05b4"
+      },
+      {
+        "name": "Necropotence",
+        "set_code": "sld",
+        "number": "2609",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "9dc85cee-3201-5362-99d1-e768d01c9d27"
+      },
+      {
+        "name": "Command Tower",
+        "set_code": "sld",
+        "number": "2610",
+        "foil": false,
+        "count": 1,
+        "mtgjson_uuid": "0f314c17-25b0-5f3e-b7fc-5f0c1d5c5702"
+      }
+    ],
+    "sideboard": [],
+    "commander": [],
+    "displayCommander": [],
+    "planarDeck": [],
+    "schemeDeck": [],
+    "tokens": [],
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "sourceSetCodes": [
+      "sld"
+    ],
+    "source": "https://secretlair.wizards.com/us/product/1253705"
+  },
+  {
     "name": "Marvel: The Will of Doom Foil Edition",
     "type": "Secret Lair Drop",
     "category": "box",
