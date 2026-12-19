@@ -684131,7 +684131,16 @@
         "mtgjson_uuid": "93e2d1fb-1976-5e3f-b30c-e76a061e081a"
       }
     ],
-    "displayCommander": [],
+    "displayCommander": [
+      {
+        "name": "Zada, Hedron Grinder",
+        "set_code": "sld",
+        "number": "2423",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "d14fc437-a475-583d-a497-69ed0e3d2832"
+      }
+    ],
     "planarDeck": [],
     "schemeDeck": [],
     "tokens": [

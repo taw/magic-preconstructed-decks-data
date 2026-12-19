@@ -677619,6 +677619,14 @@
       {
         "name": "Zada, Hedron Grinder",
         "set_code": "sld",
+        "number": "2423",
+        "foil": true,
+        "count": 1,
+        "mtgjson_uuid": "d14fc437-a475-583d-a497-69ed0e3d2832"
+      },
+      {
+        "name": "Zada, Hedron Grinder",
+        "set_code": "sld",
         "number": "2406",
         "foil": true,
         "count": 1,
